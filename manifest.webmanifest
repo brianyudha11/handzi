@@ -1,1 +1,1 @@
-{"name":"Handzi","short_name":"Handzi","start_url":"./","display":"fullscreen","background_color":"#FFF8EE","theme_color":"#FFF8EE","lang":"id","scope":"./","orientation":"landscape","icons":[{"src":"logo-handzi-ikon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"Handzi","short_name":"Handzi","start_url":"./","display":"fullscreen","background_color":"#FFF8EE","theme_color":"#FFF8EE","lang":"id","scope":"./","orientation":"landscape","icons":[{"src":"logo-handzi-ikon.webp","sizes":"512x512","type":"image/webp"}]}
